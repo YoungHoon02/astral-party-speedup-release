@@ -1,8 +1,8 @@
 {
     "schemaVersion":  1,
-    "version":  "1.2.1",
-    "downloadUrl":  "https://github.com/YoungHoon02/astral-party-speedup-release/releases/download/v1.2.1/AstralPartyAnimSpeed-v1.2.1.zip",
-    "sha256":  "2d2cd32d3f78d8e6208a8184def066a15e39edda8238e1af3c564f3c9349b571",
-    "size":  71906,
-    "notes":  "게임 업데이트로 보이지 않던 배속 설정을 키 설정 화면 맨 아래로 옮겼습니다. PvP에서는 배속 기능이 완전히 꺼집니다."
+    "version":  "1.2.2",
+    "downloadUrl":  "https://github.com/YoungHoon02/astral-party-speedup-release/releases/download/v1.2.2/AstralPartyAnimSpeed-v1.2.2.zip",
+    "sha256":  "942b127cd6469d280f4ff0163093f5815ddf35a212197e259ad75ba247a535ff",
+    "size":  71989,
+    "notes":  "설정 창에 다른 모드 항목이 함께 붙을 때 배속 항목이 계속 밀려 내려가던 문제를 고쳤습니다."
 }
