@@ -4,5 +4,5 @@
     "downloadUrl":  "https://github.com/YoungHoon02/astral-party-speedup-release/releases/download/v1.2.2/AstralPartyAnimSpeed-v1.2.2.zip",
     "sha256":  "942b127cd6469d280f4ff0163093f5815ddf35a212197e259ad75ba247a535ff",
     "size":  71989,
-    "notes":  "설정 창에 다른 모드 항목이 함께 붙을 때 배속 항목이 계속 밀려 내려가던 문제를 고쳤습니다."
+    "notes":  "설정 창에서 배속 항목이 다른 모드 항목과 겹치던 문제를 고쳤습니다."
 }
